@@ -1,10 +1,9 @@
 :root {
-  --color-title: #333333;
-  --color-text: #666666;
-  --color-text-secondary: #ffffff;
-  --color-accent: #ff4e50;
+    --color-title: #333333;
+    --color-text: #666666;
+    --color-text-secondary: #ffffff;
+    --color-accent: #ff4e50;
 }
-
 *,
 *::before,
 *::after {
@@ -12,136 +11,117 @@
     margin: 0;
     padding: 0;
 }
-
 body {
     font-family: Roboto, sans-serif;
     color: var(--color-text);
-    background-color: #f9f9f9; 
+    background: #f9f9f9;
 }
-
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: Montserrat, sans-serif;
     color: var(--color-title);
 }
-
 img {
-    max-width: 100%;
-    height: 100%;
     display: block;
+    width: 100%;
+    height: 100%;
 }
-
 a {
-    font-family: Montserrat, sans-serif;
     text-decoration: none;
     color: inherit;
 }
-
-ul, li {
+ul,
+li {
     list-style: none;
 }
-
 button {
     cursor: pointer;
     font-family: Montserrat, sans-serif;
 }
-
 .container {
-  max-width: 1600px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center; 
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
 }
-
 .film__poster-wrapper,
 .film__info-wrapper {
-  flex: 1;
+    flex: 1;
 }
-
 .film__poster-wrapper {
-  width: 100%;
-  aspect-ratio: 1/1;
-  overflow: hidden;
+    position: relative;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
 }
-
+.film__poster-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.15)
+    );
+}
 .film__poster {
-  width: 100%;
-  object-fit: cover;
-  object-position: 50% 58%;
+    object-fit: cover;
+    object-position: 50% 58%;
 }
-
 .film__info-wrapper {
-  position: relative;
-  padding: 60px; 
-  display: flex;
-  flex-direction: column;
-  gap: 25px; 
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    background: #fff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 .film__title {
-  font-size: 3.5rem; 
-  font-weight: 800;
-  line-height: 1.2;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
 }
-
 .film__quote {
-  font-family: Montserrat, sans-serif;
-  font-size: 1.5rem; 
-  font-style: italic;
-  color: var(--color-accent); 
-  font-weight: 500;
+    font-family: Montserrat, sans-serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--color-accent);
+    font-weight: 500;
 }
-
 .film__desc.lg {
-  font-size: 1.25rem;
-  line-height: 1.6;
-  color: var(--color-text);
+    font-size: 1.25rem;
+    line-height: 1.6;
 }
-
-/* Кнопка */
 .film__trailer-btn {
-  display: inline-block;
-  align-self: flex-start;
-  margin-top: 20px;
-  padding: 15px 40px;
-  font-size: 1rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  background-color: var(--color-accent);
-  color: var(--color-text-secondary);
-  border: none;
-  border-radius: 5px;
-  transition: opacity 0.2s ease;
+    align-self: flex-start;
+    margin-top: 20px;
+    padding: 15px 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: var(--color-accent);
+    color: var(--color-text-secondary);
+    border: none;
+    border-radius: 5px;
+    transition: opacity 0.2s ease;
 }
-
 .film__trailer-btn:hover {
-  opacity: 0.9;
+    opacity: 0.9;
 }
-
 @media screen and (max-width: 768px) {
     .container {
         flex-direction: column;
     }
-    
     .film__info-wrapper {
         padding: 30px 20px;
     }
-
     .film__title {
-        font-size: 2.5rem; 
+        font-size: 2.5rem;
     }
-
     .film__quote {
         font-size: 1.2rem;
     }
-
     .film__desc.lg {
         font-size: 1.1rem;
-    }
-
-    .modal[data-modal='close'] {
-        display: none;
-    }
-    
-    .modal[data-modal='open'] {
-        display: block;
     }
 }
