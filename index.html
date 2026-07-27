@@ -3,35 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harry Potter</title>
+    <title>Гаррі Поттер і філософський камінь</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Roboto:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<section class="film film__section">
-    <div class="film__container container">
-        <div class="film__poster-wrapper">
-            <img
-                class="film__poster"
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTCVQls0owIPpW22x1MOQOBs0PS4CZa9skNEt8MD7AWQ&s"
-                alt=""
-            >
-        </div>
-        <div class="film__info-wrapper">
-            <h2 class="film__title">Гаррі Поттер і філософський камінь</h2>
-            <span class="film__quote">
-                «Подорож до магії починається тут»
-            </span>
-            <p class="film__desc lg">
-                Одинадцятирічний сирота Гаррі Поттер дізнається, що його батьки були могутніми чарівниками, а сам він володіє магічною силою. Залишивши похмуре життя з дядьком та тіткою, Гаррі вирушає до Гоґвортсу — школи чарівництва, де на нього чекають справжні друзі, таємниці минулого та небезпечний Філософський камінь.
-            </p>
-            <button class="film__trailer-btn">
-                Дивитися трейлер
-            </button>
-        </div>
-    </div>
-</section>
+    <main>
+        <section class="film">
+            <div class="film__container container">
+                <div class="film__poster-wrapper" aria-hidden="true"></div>
+                
+                <div class="film__info-wrapper">
+                    <h1 class="film__title">Гаррі Поттер і філософський камінь</h1>
+                    <span class="film__quote">
+                        «Подорож до магії починається тут»
+                    </span>
+                    <p class="film__desc film__desc--lg">
+                        Одинадцятирічний сирота Гаррі Поттер дізнається, що його батьки були могутіми чарівниками, а сам він володіє магічною силою. Залишивши похмуре життя з дядьком та тіткою, Гаррі вирушає до Гоґвортсу — школи чарівництва, де на нього чекають справжні друзі, таємниці минулого та небезпечний Філософський камінь.
+                    </p>
+                    <button type="button" class="film__trailer-btn">
+                        Дивитися трейлер
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
